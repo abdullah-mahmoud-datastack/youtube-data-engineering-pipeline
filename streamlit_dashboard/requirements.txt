@@ -1,0 +1,13 @@
+# Web Framework
+streamlit==1.32.0
+
+# Data Manipulation
+pandas==2.2.1
+numpy==1.26.4
+
+# Snowflake Connection
+snowflake-connector-python==3.7.0
+snowflake-snowpark-python==1.13.0
+
+# Performance (Helps Snowflake process Parquet/DataFrames faster)
+pyarrow==15.0.0
